@@ -1,0 +1,169 @@
+{
+  "company": "Us Cerradão",
+  "farm": "12252",
+  "field_code": "-",
+  "crop": "Cana de Açucar",
+  "season": "26-27",
+  "survey_date": "2026-12-18",
+  "survey_type": "Levantamento de daninhas",
+  "technician": "Renan Candea",
+  "notes": "",
+  "basemap": "none",
+  "publication_mode": "github_pages",
+  "publication_id": "us-cerradao-12252-daninhas-20261218-v1",
+  "publication_slug": "us-cerradao-12252-daninhas-20261218-v1",
+  "layers": [
+    {
+      "role": "orthomosaic",
+      "name": "Ortomosaico",
+      "enabled": true,
+      "visible": true,
+      "queryable": false,
+      "output": "orthomosaic.pmtiles",
+      "format": "raster_pmtiles",
+      "geometry_type": "Raster",
+      "style": {},
+      "files": [
+        "orthomosaic.pmtiles"
+      ]
+    },
+    {
+      "role": "grid",
+      "name": "Grade de infestação (25 m)",
+      "enabled": true,
+      "visible": false,
+      "queryable": true,
+      "output": "grid.geojson",
+      "format": "geojson",
+      "geometry_type": "Polygon",
+      "style": {
+        "fill-opacity": 0.55
+      }
+    },
+    {
+      "role": "boundary",
+      "name": "Talhão",
+      "enabled": true,
+      "visible": true,
+      "queryable": true,
+      "output": "boundary.geojson",
+      "format": "geojson",
+      "geometry_type": "Polygon",
+      "style": {
+        "line-color": "#e41a1c",
+        "line-width": 3,
+        "fill-opacity": 0,
+        "line-opacity": 1.0
+      }
+    },
+    {
+      "role": "spray",
+      "name": "Área de aplicação (+2 m)",
+      "enabled": true,
+      "visible": true,
+      "queryable": true,
+      "output": "spray.geojson",
+      "format": "geojson",
+      "geometry_type": "Polygon",
+      "style": {
+        "line-color": "#6dd5ed",
+        "line-width": 1.5,
+        "fill-color": "#6dd5ed",
+        "fill-opacity": 0.12
+      }
+    },
+    {
+      "role": "weeds",
+      "name": "Reboleiras de daninhas",
+      "enabled": true,
+      "visible": true,
+      "queryable": true,
+      "output": "weeds.geojson",
+      "format": "geojson",
+      "geometry_type": "Polygon",
+      "style": {
+        "line-color": "#e8590c",
+        "fill-opacity": 0.78
+      }
+    }
+  ],
+  "statistics": {
+    "area_ha": 41.2016,
+    "weed_count": 270,
+    "weed_area_ha": 1.2556,
+    "weed_area_m2": 12556.2,
+    "weed_percentage": 3.05,
+    "weed_mean_m2": 46.5,
+    "weed_max_m2": 1002.86,
+    "weed_per_ha": 6.55,
+    "weed_classes": {
+      "< 5 m²": 0,
+      "5–25 m²": 97,
+      "25–100 m²": 155,
+      ">= 100 m²": 18
+    },
+    "weed_class_area_m2": {
+      "< 5 m²": 0,
+      "5–25 m²": 1205.4,
+      "25–100 m²": 5920.5,
+      ">= 100 m²": 5430.6
+    },
+    "spray_area_ha": 2.92,
+    "spray_percentage": 7.09,
+    "spray_savings_percentage": 92.91,
+    "spray_margin_m": 2.0,
+    "grid_size_m": 25.0,
+    "grid_cells": 245,
+    "grid_max_pct": 75.33
+  },
+  "weed_classes": [
+    {
+      "name": "< 5 m²",
+      "min_m2": 0,
+      "max_m2": 5,
+      "color": "#f4d03f"
+    },
+    {
+      "name": "5–25 m²",
+      "min_m2": 5,
+      "max_m2": 25,
+      "color": "#f39c12"
+    },
+    {
+      "name": "25–100 m²",
+      "min_m2": 25,
+      "max_m2": 100,
+      "color": "#e8590c"
+    },
+    {
+      "name": ">= 100 m²",
+      "min_m2": 100,
+      "max_m2": null,
+      "color": "#c0392b"
+    }
+  ],
+  "bounds": [
+    -49.164388742495504,
+    -19.98505682226931,
+    -49.154222531264,
+    -19.979249672320787
+  ],
+  "area_ha": 41.2016,
+  "created_at": "2026-12-18T15:46:06.785882+00:00",
+  "plugin": "rc_webgis_daninhas 1.3.0",
+  "layer_files": {
+    "orthomosaic": "orthomosaic.pmtiles",
+    "grid": "grid.geojson",
+    "boundary": "boundary.geojson",
+    "spray": "spray.geojson",
+    "weeds": "weeds.geojson"
+  },
+  "orthomosaic": {
+    "enabled": true,
+    "type": "pmtiles",
+    "mode": "single",
+    "files": [
+      "orthomosaic.pmtiles"
+    ]
+  }
+}
